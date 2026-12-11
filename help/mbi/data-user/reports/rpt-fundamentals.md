@@ -154,7 +154,7 @@ Consulte lo siguiente:
 1. Haga clic en el icono de engranaje en la esquina superior derecha de cualquier informe.
 1. En el menú desplegable, seleccione `Enlarge`.
 1. Cuando se agrande el informe, haga clic en **[!UICONTROL Download]**, en la esquina superior derecha del informe.
-1. Seleccione el formato de imagen preferido en la lista desplegable. La descarga comienza inmediatamente.
+1. Select usa el formato de imagen preferido del menú desplegable. La descarga comienza inmediatamente.
 
 Consulte lo siguiente:
 
